@@ -1,0 +1,7 @@
+Fonts used on this site, hosted here instead of loading them from a third party:
+
+Fraunces. Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces).
+Inter. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter).
+
+Both are licensed under the SIL Open Font License, Version 1.1, which permits use and
+redistribution. Full license text: https://openfontlicense.org
